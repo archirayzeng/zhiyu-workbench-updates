@@ -1,0 +1,124 @@
+{
+  "schema": 1,
+  "version": "2026.11.15.1",
+  "updated_at": "2026-11-15",
+  "note": "公众号后台接口规则基线。改版时优先用远程下发覆盖，不要动代码。",
+  "endpoints": {
+    "editor": {
+      "desc": "编辑器页：取素材上传与建草稿要用的 ticket / user_name",
+      "url": "https://mp.weixin.qq.com/cgi-bin/appmsg?t=media/appmsg_edit_v2&action=edit&isNew={is_new}&type={type}&createType=0&token={token}&lang=zh_CN",
+      "query": {
+        "is_new": "1",
+        "type": "77"
+      },
+      "patterns": {
+        "ticket": "ticket[\"']?\\s*[:=]\\s*[\"']?([\\w%.-]+)",
+        "user_name": "user_name[\"']?\\s*[:=]\\s*[\"']?([\\w%.-]+)"
+      },
+      "expired_marks": [
+        "登录超时",
+        "请重新登录",
+        "过期"
+      ]
+    },
+    "upload_material": {
+      "desc": "统一素材上传（封面与正文图都走它）",
+      "url": "https://mp.weixin.qq.com/cgi-bin/filetransfer?action=upload_material&f=json&scene=8&writetype=doublewrite&groupid=1&ticket_id={user_name}&ticket={ticket}&svr_time={svr_time}&token={token}&lang=zh_CN",
+      "query": {
+        "f": "json",
+        "scene": "8",
+        "writetype": "doublewrite",
+        "groupid": "1"
+      },
+      "media_id_paths": [
+        "content.media_id",
+        "media_id"
+      ],
+      "cdn_paths": [
+        "content.cdn_url",
+        "cdn_url"
+      ]
+    },
+    "upload_img": {
+      "desc": "正文图上传兜底接口（部分账号仍可用）",
+      "url": "https://mp.weixin.qq.com/cgi-bin/media/uploadimg?action=uploadimg&f=json&token={token}&lang=zh_CN",
+      "url_paths": [
+        "url",
+        "cdn_url"
+      ]
+    },
+    "create_draft": {
+      "desc": "建草稿",
+      "url": "https://mp.weixin.qq.com/cgi-bin/operate_appmsg?t=ajax-response&sub=create&type=10&token={token}&lang=zh_CN&f=json&ajax=1",
+      "form": {
+        "token": "{token}",
+        "lang": "zh_CN",
+        "f": "json",
+        "ajax": "1",
+        "random": "{random}",
+        "AppMsgId": "",
+        "count": "1",
+        "data_seq": "0",
+        "operate_from": "Chrome",
+        "isnew": "1",
+        "articlenum": "1",
+        "sourceurl0": "",
+        "show_cover_pic0": "0",
+        "shortvideofileid0": "",
+        "copyright_type0": "0",
+        "fileid0": "",
+        "need_open_comment0": "0",
+        "only_fans_can_comment0": "0",
+        "can_reward0": "0"
+      },
+      "fields": {
+        "title": "title0",
+        "author": "author0",
+        "digest": "digest0",
+        "content": "content0",
+        "cover_media_id": "thumb_media_id0",
+        "cover_cdn": "cdn_url0"
+      },
+      "cover_variants": [
+        "cdn_235_1_url0",
+        "cdn_1_1_url0",
+        "cdn_16_9_url0"
+      ],
+      "limits": {
+        "title": 64,
+        "digest": 120
+      },
+      "ok_path": "ret",
+      "ok_fallback": "base_resp.ret",
+      "ok_value": "0",
+      "id_keys": [
+        "appMsgId",
+        "appmsgid",
+        "app_msg_id",
+        "msgId",
+        "msgid"
+      ]
+    },
+    "readback": {
+      "desc": "推后回读刚建的草稿（拿不到就明说未核验，不假报）",
+      "url": "https://mp.weixin.qq.com/cgi-bin/appmsg?t=media/appmsg_edit_v2&action=edit&isNew=0&type=77&appmsgid={appmsgid}&token={token}&lang=zh_CN",
+      "content_patterns": [
+        "<textarea[^>]*id=[\"']js_content[\"'][^>]*>(.*?)</textarea>",
+        "id=[\"']js_content[\"'][^>]*>(.*?)</div>",
+        "\"content\"\\s*:\\s*\"((?:\\\\.|[^\"\\\\]){200,})\"",
+        "content0[\"']?\\s*[:=]\\s*[\"']([^\"']{200,})[\"']"
+      ],
+      "min_len": 200
+    },
+    "nickname": {
+      "desc": "从后台首页抓公众号真实昵称",
+      "url": "https://mp.weixin.qq.com/cgi-bin/home?t=home/index&lang=zh_CN&token={token}",
+      "patterns": [
+        "real_nick_name\\s*:\\s*\"([^\"]+)\"",
+        "nick_name\\s*:\\s*\"([^\"]+)\"",
+        "real_nick_name\\s*:\\s*'([^']+)'"
+      ]
+    }
+  },
+  "sig": "99a7995468c41dcba15eba771a085d36b655d441c5a0824f29bdde2db7c916c0"
+}
