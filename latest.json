@@ -1,9 +1,9 @@
 {
-  "version": "1.0.1",
+  "version": "1.1.9",
   "channel": "stable",
-  "released_at": "2026-11-07",
+  "released_at": "2026-11-25",
   "min_version": "1.0.0",
-  "notes": "新增版本更新提醒：发现新版本自动弹窗，点一下即可完成更新；另含若干体验优化。",
+  "notes": "授权安全加固：修复可绕过尝试；免费试用 3 篇用完后统一提示升级永久版，功能全部暂停",
   "assets": {
     "web": [
       "https://raw.githubusercontent.com/archirayzeng/zhiyu-workbench-updates/main/web.zip",
@@ -16,8 +16,8 @@
     "full": "https://github.com/archirayzeng/zhiyu-workbench-updates/releases"
   },
   "hashes": {
-    "web": "47a918600182e7ffc955b41888e6780a4ed8bf66d3bad262f3b374d24243d369",
-    "src": "b203983cc929f21f0f5b703e3b412e30c4de2f9e3029f2dd79c0e5f1b0ac762d"
+    "web": "a8e2f62e51d0d847de09547d288ec20c044287088b622d3123e46fa1a487dcab",
+    "src": "fb2811a35767eaf9d0c05bcf49bc84aefcdef4d9cc1258ee879edf632e1bb9f8"
   },
   "encrypted": {
     "src": "fernet-v1"
