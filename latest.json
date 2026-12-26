@@ -1,5 +1,5 @@
 {
-  "version": "1.2.3",
+  "version": "1.2.4",
   "channel": "stable",
   "released_at": "2026-12-26",
   "min_version": "1.0.0",
@@ -20,14 +20,14 @@
     "full": "https://github.com/archirayzeng/zhiyu-workbench-updates/releases"
   },
   "hashes": {
-    "web": "793dc888f3c609bfa8d55bdd4afb1992e364bef15a1833b99b2bd474627000bc",
-    "src": "7db0197018cc65220ea5c7852e2cf6e7906e3bc91c5129f1a0b769466199bae0",
-    "data": "65784358875b1e9b0ca48917cb93924ad4b3d11341a8f455cbd543fcd127f15f"
+    "web": "643431ba08bae965efc266c2033db892d72ce0e33301577eb9d60bf18207eed0",
+    "src": "ad9dfc640bb6571e33fe84a8c425f9fd6d23f36a51abb7119c7650e2b844481c",
+    "data": "f250b30c2b27f0a335c3dfa029caa32afa5041fe44e41b0c731867f2e977afe6"
   },
   "encrypted": {
     "src": "fernet-v1",
     "data": "fernet-v1"
   },
-  "data_version": "65784358875b",
+  "data_version": "f250b30c2b27",
   "forced_full": false
 }
