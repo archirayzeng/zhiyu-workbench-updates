@@ -1,9 +1,9 @@
 {
-  "version": "1.2.0",
+  "version": "1.2.2",
   "channel": "stable",
-  "released_at": "2026-11-27",
+  "released_at": "2026-12-26",
   "min_version": "1.0.0",
-  "notes": "界面改版：默认皮肤换成墨色纸感（去蓝调、去阴影，按钮与表格更安静）；更新前先备份你自己改过的文件再覆盖；修复新界面在旧后端下被误判成试用版",
+  "notes": "新增「知识中心」：16 个赛道 200+ 篇爆款拆解，可看可拆；写作配图更贴合正文；修复素材挖掘默认词不显示",
   "assets": {
     "web": [
       "https://raw.githubusercontent.com/archirayzeng/zhiyu-workbench-updates/main/web.zip",
@@ -13,14 +13,21 @@
       "https://raw.githubusercontent.com/archirayzeng/zhiyu-workbench-updates/main/src.bin",
       "https://cdn.jsdelivr.net/gh/archirayzeng/zhiyu-workbench-updates@main/src.bin"
     ],
+    "data": [
+      "https://raw.githubusercontent.com/archirayzeng/zhiyu-workbench-updates/main/data.bin",
+      "https://cdn.jsdelivr.net/gh/archirayzeng/zhiyu-workbench-updates@main/data.bin"
+    ],
     "full": "https://github.com/archirayzeng/zhiyu-workbench-updates/releases"
   },
   "hashes": {
-    "web": "4e4eeff1a97cbb86e054e71c4b798abe6f3109d1817f87e9c4e73958360835d4",
-    "src": "944e585c03118382f18e3091d7618933a872338dd3ff2ffa6a34a3d71fd52a09"
+    "web": "706408c003d62b165574883f00f9c4e30b2e3b93895e56a774ae2e42bb59daa4",
+    "src": "de7aad593bb33f81e5e1486a433a914eee0912ce07e184e47c08678f0cb93169",
+    "data": "442554479ac1696584decc70f38c92ca12600f4d6c9f5d946be0f9bc7d54dbd1"
   },
   "encrypted": {
-    "src": "fernet-v1"
+    "src": "fernet-v1",
+    "data": "fernet-v1"
   },
+  "data_version": "442554479ac1",
   "forced_full": false
 }
