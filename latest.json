@@ -1,9 +1,9 @@
 {
-  "version": "1.2.6",
+  "version": "1.2.7",
   "channel": "stable",
   "released_at": "2026-12-27",
   "min_version": "1.0.0",
-  "notes": "本次更新 · 永久版新增 8 套排版风格与重点句加粗 · 修复自动配图没找到封面时草稿箱没有封面图的问题 · 写作台配图区会标明「封面 / 封面（自动）」",
+  "notes": "本次更新 · 8 套排版风格统一加上标题序号（设问句 / 短句自动编号 01、02…，章节眉题仍为 PART 01） · 极简杂志、纸墨书卷、黑白高级、重点扫读、夜读沉浸、重点加粗，新增小卡片样式 · 修复自动配图没找到封面时草稿箱没有封面图的问题",
   "assets": {
     "web": [
       "https://raw.githubusercontent.com/archirayzeng/zhiyu-workbench-updates/main/web.zip",
@@ -21,13 +21,13 @@
   },
   "hashes": {
     "web": "bc4753ef6ee2902f7029b420ef270203bb7e22afbf2ac118f885db5cc8eafb13",
-    "src": "efc6d8e745c9e9acec202353b389b946d8f0cfadf7f0967252107b8b3cbb43a4",
-    "data": "728efb61d332b86de2c59db5076e79b67af80aab19d237781db80489565fea85"
+    "src": "b18ddae62c7809d839576b4f2bc9bfead1a8dcd4353fda16352da41fdfa5d253",
+    "data": "3545450f979b6d8d3667a3c4edf3f9b54937d93be52b831c2bb6f960d4c18161"
   },
   "encrypted": {
     "src": "fernet-v1",
     "data": "fernet-v1"
   },
-  "data_version": "728efb61d332",
+  "data_version": "3545450f979b",
   "forced_full": false
 }
