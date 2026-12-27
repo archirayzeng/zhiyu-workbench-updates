@@ -1,9 +1,9 @@
 {
-  "version": "1.2.10",
+  "version": "1.2.11",
   "channel": "stable",
-  "released_at": "2026-12-27",
+  "released_at": "2026-12-28",
   "min_version": "1.0.0",
-  "notes": "本次更新 · 修复部分电脑点「检查更新」显示已是最新、收不到新版本的问题：检查更新会同时比对多个下载源，自动取版本号最新的清单 · 下载更新包时逐个校验完整性，遇到旧包或坏包自动换下一个源重试，更新更稳 · 更新完成后自动重启生效",
+  "notes": "本次更新 · 修正品牌图标字体：「知渔」图标之前误用了系统字体，这次换回定稿的站酷小薇体，托盘 / 窗口标题栏 / 页签 / 侧栏图标同步更新（关掉重开一次生效） · 默认皮肤侧栏的品牌名「知渔工作台」也换成同一款字，和图标一套字 · 修复图标生成脚本：字体没加载成功时会中止，不再悄悄生成错字图标",
   "assets": {
     "web": [
       "https://raw.githubusercontent.com/archirayzeng/zhiyu-workbench-updates/main/web.zip",
@@ -20,14 +20,14 @@
     "full": "https://github.com/archirayzeng/zhiyu-workbench-updates/releases"
   },
   "hashes": {
-    "web": "5cefb6a5e8dff5e8b94892b2bb8f4d6d1b2644f610024139433a1ab09bcd0547",
-    "src": "4f54efca3fb4ec9e992e529e6efb57cca019f0af92d3d2d77fbb19c3a9c82bc2",
-    "data": "d6879ee1e42bf5a5878d3144bed0b6edd1c251dc1513c0fa29dc255d27860d6e"
+    "web": "4e77418bb5aca679cc96c160db364f6df78ce627acf60162bccdc22fa5b597da",
+    "src": "50f6ca4bcfeb1684f8e6beede32aa98841722bd4ffc87fbc4131b5a4cb870ede",
+    "data": "99111e95be0ed9608568f7bc964d1145068d42c2298185538d05b39bc67417de"
   },
   "encrypted": {
     "src": "fernet-v1",
     "data": "fernet-v1"
   },
-  "data_version": "d6879ee1e42b",
+  "data_version": "99111e95be0e",
   "forced_full": false
 }
