@@ -1,9 +1,9 @@
 {
-  "version": "1.2.4",
+  "version": "1.2.5",
   "channel": "stable",
-  "released_at": "2026-12-26",
+  "released_at": "2026-12-27",
   "min_version": "1.0.0",
-  "notes": "修复了一些 bug",
+  "notes": "本次更新 · 更新职场选题底层代码模型，选题更丰富，可查看原文报道 · 知识中心语料已同步，打开即可使用 · 启用「知渔」品牌图标，窗口、任务栏与托盘统一显示",
   "assets": {
     "web": [
       "https://raw.githubusercontent.com/archirayzeng/zhiyu-workbench-updates/main/web.zip",
@@ -21,13 +21,13 @@
   },
   "hashes": {
     "web": "643431ba08bae965efc266c2033db892d72ce0e33301577eb9d60bf18207eed0",
-    "src": "ad9dfc640bb6571e33fe84a8c425f9fd6d23f36a51abb7119c7650e2b844481c",
-    "data": "f250b30c2b27f0a335c3dfa029caa32afa5041fe44e41b0c731867f2e977afe6"
+    "src": "4059e3d83e11d85c14f570a1faea3b28c6e7a183998705486c28b4b9cfa87aca",
+    "data": "a5c9a064a20d5eca64aa434adcd55d959689d432bac64744d6d5091d91bf89b6"
   },
   "encrypted": {
     "src": "fernet-v1",
     "data": "fernet-v1"
   },
-  "data_version": "f250b30c2b27",
+  "data_version": "a5c9a064a20d",
   "forced_full": false
 }
