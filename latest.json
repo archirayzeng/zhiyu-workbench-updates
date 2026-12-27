@@ -1,9 +1,9 @@
 {
-  "version": "1.2.8",
+  "version": "1.2.9",
   "channel": "stable",
   "released_at": "2026-12-27",
   "min_version": "1.0.0",
-  "notes": "本次更新 · 侧栏左上角换成最新「知渔」品牌图标 · 登录过期时自动弹出扫码登录，扫完稿子还在、回来再点推送即可 · 更新完成后自动退出并重新打开工作台（本次需按提示点一次「立即重启」，之后更新全自动） · 8 套排版卡片换成真实预览图，非经典版式自动收起配色主题 · 重点句加粗的勾不再过大，自动加粗与点选加粗可同时用",
+  "notes": "本次更新 · 扫码登录更稳：Chrome / Edge 装在自定义目录或绿色版也能自动找到，修复部分电脑提示「浏览器全部启动失败」 · 写作新增「篇幅」选项：默认 / 加长版（约 1200 字） · 配图尺寸统一：正文横图/方图统一 4:3、竖图保持原比例不裁，封面统一 900×383 · 更新完成后自动重启生效",
   "assets": {
     "web": [
       "https://raw.githubusercontent.com/archirayzeng/zhiyu-workbench-updates/main/web.zip",
@@ -20,14 +20,14 @@
     "full": "https://github.com/archirayzeng/zhiyu-workbench-updates/releases"
   },
   "hashes": {
-    "web": "3f6c61b781af1005d621d9eecee9a63f2fdea01911ff064b287ffd11e09ef851",
-    "src": "596d3376bb570509b6e03128fb14286418f18d785bf5d5a855e667d824ecc68c",
-    "data": "31c73a2fbd7677dc2a3741a876a865292f678dd7a96247802d0309ffa969bbc1"
+    "web": "6931dda1d9fb4f81668ee24fabcb07c636618ad52bdd5280bb1d9702afbf0dcb",
+    "src": "2024cb161c01a4ffc65aaebe44f81af113e714ebbbb0d1de5d713e06e5dbb197",
+    "data": "8ddd993d8cb9484c5825031d6f5ed7870a865cdc5c1acacaccf3b44682eb9044"
   },
   "encrypted": {
     "src": "fernet-v1",
     "data": "fernet-v1"
   },
-  "data_version": "31c73a2fbd76",
+  "data_version": "8ddd993d8cb9",
   "forced_full": false
 }
