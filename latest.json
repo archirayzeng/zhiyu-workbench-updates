@@ -1,9 +1,9 @@
 {
-  "version": "1.2.5",
+  "version": "1.2.6",
   "channel": "stable",
   "released_at": "2026-12-27",
   "min_version": "1.0.0",
-  "notes": "本次更新 · 更新职场选题底层代码模型，选题更丰富，可查看原文报道 · 知识中心语料已同步，打开即可使用 · 启用「知渔」品牌图标，窗口、任务栏与托盘统一显示",
+  "notes": "本次更新 · 永久版新增 8 套排版风格与重点句加粗 · 修复自动配图没找到封面时草稿箱没有封面图的问题 · 写作台配图区会标明「封面 / 封面（自动）」",
   "assets": {
     "web": [
       "https://raw.githubusercontent.com/archirayzeng/zhiyu-workbench-updates/main/web.zip",
@@ -20,14 +20,14 @@
     "full": "https://github.com/archirayzeng/zhiyu-workbench-updates/releases"
   },
   "hashes": {
-    "web": "643431ba08bae965efc266c2033db892d72ce0e33301577eb9d60bf18207eed0",
-    "src": "4059e3d83e11d85c14f570a1faea3b28c6e7a183998705486c28b4b9cfa87aca",
-    "data": "a5c9a064a20d5eca64aa434adcd55d959689d432bac64744d6d5091d91bf89b6"
+    "web": "bc4753ef6ee2902f7029b420ef270203bb7e22afbf2ac118f885db5cc8eafb13",
+    "src": "efc6d8e745c9e9acec202353b389b946d8f0cfadf7f0967252107b8b3cbb43a4",
+    "data": "728efb61d332b86de2c59db5076e79b67af80aab19d237781db80489565fea85"
   },
   "encrypted": {
     "src": "fernet-v1",
     "data": "fernet-v1"
   },
-  "data_version": "a5c9a064a20d",
+  "data_version": "728efb61d332",
   "forced_full": false
 }
