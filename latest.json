@@ -1,9 +1,9 @@
 {
-  "version": "1.2.9",
+  "version": "1.2.10",
   "channel": "stable",
   "released_at": "2026-12-27",
   "min_version": "1.0.0",
-  "notes": "本次更新 · 扫码登录更稳：Chrome / Edge 装在自定义目录或绿色版也能自动找到，修复部分电脑提示「浏览器全部启动失败」 · 写作新增「篇幅」选项：默认 / 加长版（约 1200 字） · 配图尺寸统一：正文横图/方图统一 4:3、竖图保持原比例不裁，封面统一 900×383 · 更新完成后自动重启生效",
+  "notes": "本次更新 · 修复部分电脑点「检查更新」显示已是最新、收不到新版本的问题：检查更新会同时比对多个下载源，自动取版本号最新的清单 · 下载更新包时逐个校验完整性，遇到旧包或坏包自动换下一个源重试，更新更稳 · 更新完成后自动重启生效",
   "assets": {
     "web": [
       "https://raw.githubusercontent.com/archirayzeng/zhiyu-workbench-updates/main/web.zip",
@@ -20,14 +20,14 @@
     "full": "https://github.com/archirayzeng/zhiyu-workbench-updates/releases"
   },
   "hashes": {
-    "web": "6931dda1d9fb4f81668ee24fabcb07c636618ad52bdd5280bb1d9702afbf0dcb",
-    "src": "2024cb161c01a4ffc65aaebe44f81af113e714ebbbb0d1de5d713e06e5dbb197",
-    "data": "8ddd993d8cb9484c5825031d6f5ed7870a865cdc5c1acacaccf3b44682eb9044"
+    "web": "5cefb6a5e8dff5e8b94892b2bb8f4d6d1b2644f610024139433a1ab09bcd0547",
+    "src": "4f54efca3fb4ec9e992e529e6efb57cca019f0af92d3d2d77fbb19c3a9c82bc2",
+    "data": "d6879ee1e42bf5a5878d3144bed0b6edd1c251dc1513c0fa29dc255d27860d6e"
   },
   "encrypted": {
     "src": "fernet-v1",
     "data": "fernet-v1"
   },
-  "data_version": "8ddd993d8cb9",
+  "data_version": "d6879ee1e42b",
   "forced_full": false
 }
