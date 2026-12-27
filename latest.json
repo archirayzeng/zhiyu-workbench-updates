@@ -1,9 +1,9 @@
 {
-  "version": "1.2.7",
+  "version": "1.2.8",
   "channel": "stable",
   "released_at": "2026-12-27",
   "min_version": "1.0.0",
-  "notes": "本次更新 · 8 套排版风格统一加上标题序号（设问句 / 短句自动编号 01、02…，章节眉题仍为 PART 01） · 极简杂志、纸墨书卷、黑白高级、重点扫读、夜读沉浸、重点加粗，新增小卡片样式 · 修复自动配图没找到封面时草稿箱没有封面图的问题",
+  "notes": "本次更新 · 侧栏左上角换成最新「知渔」品牌图标 · 登录过期时自动弹出扫码登录，扫完稿子还在、回来再点推送即可 · 更新完成后自动退出并重新打开工作台（本次需按提示点一次「立即重启」，之后更新全自动） · 8 套排版卡片换成真实预览图，非经典版式自动收起配色主题 · 重点句加粗的勾不再过大，自动加粗与点选加粗可同时用",
   "assets": {
     "web": [
       "https://raw.githubusercontent.com/archirayzeng/zhiyu-workbench-updates/main/web.zip",
@@ -20,14 +20,14 @@
     "full": "https://github.com/archirayzeng/zhiyu-workbench-updates/releases"
   },
   "hashes": {
-    "web": "bc4753ef6ee2902f7029b420ef270203bb7e22afbf2ac118f885db5cc8eafb13",
-    "src": "b18ddae62c7809d839576b4f2bc9bfead1a8dcd4353fda16352da41fdfa5d253",
-    "data": "3545450f979b6d8d3667a3c4edf3f9b54937d93be52b831c2bb6f960d4c18161"
+    "web": "3f6c61b781af1005d621d9eecee9a63f2fdea01911ff064b287ffd11e09ef851",
+    "src": "596d3376bb570509b6e03128fb14286418f18d785bf5d5a855e667d824ecc68c",
+    "data": "31c73a2fbd7677dc2a3741a876a865292f678dd7a96247802d0309ffa969bbc1"
   },
   "encrypted": {
     "src": "fernet-v1",
     "data": "fernet-v1"
   },
-  "data_version": "3545450f979b",
+  "data_version": "31c73a2fbd76",
   "forced_full": false
 }

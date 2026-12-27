@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "2026.11.15.1",
+  "version": "2026.11.15.2",
   "updated_at": "2026-11-15",
   "note": "公众号后台接口规则基线。改版时优先用远程下发覆盖，不要动代码。",
   "endpoints": {
@@ -118,7 +118,24 @@
         "nick_name\\s*:\\s*\"([^\"]+)\"",
         "real_nick_name\\s*:\\s*'([^']+)'"
       ]
+    },
+    "draft_list": {
+      "desc": "草稿箱卡片列表（对账「推没推进去」用）",
+      "url": "https://mp.weixin.qq.com/cgi-bin/appmsg?begin={begin}&count={count}&type=77&action=list_card&token={token}&lang=zh_CN&f=json&ajax=1",
+      "items_path": "app_msg_info.item",
+      "total_path": "app_msg_info.file_cnt.draft_count",
+      "title_keys": [
+        "title"
+      ],
+      "item_title_path": "multi_item.0.title",
+      "create_keys": [
+        "create_time"
+      ],
+      "id_keys": [
+        "app_id"
+      ],
+      "max_count": 20
     }
   },
-  "sig": "99a7995468c41dcba15eba771a085d36b655d441c5a0824f29bdde2db7c916c0"
+  "sig": "e268b4c555763336a18622b7bd2b4a5f657ad9bc7fd527995abb0fcf3604f7cd"
 }
